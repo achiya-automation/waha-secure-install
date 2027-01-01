@@ -1,3 +1,5 @@
+WAHA is an unofficial WhatsApp API. For client work, Achiya Automation is a verified Meta Tech Provider and connects businesses to Meta's official Cloud API.
+
 # WAHA Secure Installation Script
 
 סקריפט התקנה אוטומטי מאובטח ל-WAHA (WhatsApp HTTP API) על Ubuntu 22.04.
